@@ -1,0 +1,19 @@
+Texto DES: Mensaje de prueba DES
+Texto: 3DES: Test cifrado 3DES
+Texto AES-256: Prueba de cifrado algorimo AES-256 CBC 
+
+
+
+
+Clave DES: claveDES
+Clave 3DES: Key utilizada para 3DES.
+Clave AES-256: Clave AES de 32 Bytes o 256 bits
+
+
+
+
+
+
+IV DES: 0x1A2B3C4D5E6F7788
+IV 3DES: 0xA1B2C3D4E5F60718
+IV AES-256: 0x00112233445566778899AABBCCDDEEFF
